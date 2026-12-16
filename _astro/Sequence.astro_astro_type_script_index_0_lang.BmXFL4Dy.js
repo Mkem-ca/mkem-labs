@@ -1,0 +1,1 @@
+import{n as e}from"./sequence.C3eJ982j.js";document.addEventListener(`astro:page-load`,()=>{let t=new AbortController,{signal:n}=t,r=matchMedia(`(prefers-reduced-motion: reduce)`);document.querySelectorAll(`.sequence`).forEach(t=>e(t,r,n)),document.addEventListener(`astro:before-swap`,()=>t.abort(),{once:!0})});
